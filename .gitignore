@@ -1,0 +1,23 @@
+.DS_Store
+
+# Ignorer tous les fichiers vidéo
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wmv
+*.flv
+*.m4v
+
+# Ignorer aussi les fichiers audio éventuels
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.flac
+
+# Dossiers contenant des vidéos générées
+compil-insta/
+compil-tiktok/
+normalized/
