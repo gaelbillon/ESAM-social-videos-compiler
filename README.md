@@ -1,6 +1,6 @@
 # README — Téléchargement, Normalisation et Compilation de Vidéos Réseaux Sociaux
 
-Ce dossier permet de **télécharger automatiquement toutes les vidéos** d’un compte **Instagram** ou **TikTok**, puis de **les normaliser** (même format, fps, audio) et enfin de **les assembler en une seule vidéo finale**.
+Ces scripts permettent de **télécharger automatiquement toutes les vidéos** d’un compte **Instagram** ou **TikTok**, puis de **les normaliser** (même format, fps, audio) et enfin de **les assembler en une seule vidéo finale**.
 
 ---
 
